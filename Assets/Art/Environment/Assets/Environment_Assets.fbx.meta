@@ -1,9 +1,24 @@
 fileFormatVersion: 2
-guid: eddc0cf0f35ca2d4184577426390751d
+guid: 81d9f19c78107ae4ba0a7ebef4fd5889
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
   externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Glass
+    second: {fileID: 2100000, guid: eca619878a859084fb62ac4f4cef8b7e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Light
+    second: {fileID: 2100000, guid: 4a3bfd381a8899444a4f2fdb75255221, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mat_Mirror
+    second: {fileID: 2100000, guid: dc54461fb66ef4b4d97c9a7bcf9406c3, type: 2}
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
